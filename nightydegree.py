@@ -5,3 +5,4 @@ a = np.array([[1, 2, 3],
 a = a.T
 a = a[:, ::-1]
 print(a)
+
